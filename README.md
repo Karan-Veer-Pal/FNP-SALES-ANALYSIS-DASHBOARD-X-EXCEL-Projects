@@ -232,7 +232,7 @@ Based on the findings, the following recommendations can help improve business p
 ](img/2Order_Table.png)
 
 ![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
-](img/3Product_Table_Table.png)
+](img/3Product_Table.png)
 
 **Data Modelling:**
 
