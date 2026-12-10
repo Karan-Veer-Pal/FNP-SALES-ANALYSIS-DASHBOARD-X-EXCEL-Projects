@@ -216,6 +216,34 @@ Based on the findings, the following recommendations can help improve business p
 ![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
 ](img/5Dashboard.png)
 
+![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
+](img/6DashBoard(2).png)
+
+---
+
+## 📸 OVERALL Preview
+
+**FNP Sales DataSet:**
+
+![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
+](img/1Customers_Table.png)
+
+![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
+](img/2Order_Table.png)
+
+![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
+](img/3Product_Table_Table.png)
+
+**Data Modelling:**
+
+![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
+](img/4Data_Modelling.png)
+
+**Insight & Recommendation:**
+
+![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
+](img/7Insight&Recommendation.png)
+
 ---
 
 ## 📌 Learning Outcomes
