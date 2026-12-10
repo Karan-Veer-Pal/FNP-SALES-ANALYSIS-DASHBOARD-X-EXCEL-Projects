@@ -217,7 +217,7 @@ Based on the findings, the following recommendations can help improve business p
 ](img/5Dashboard.png)
 
 ![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
-](img/6DashBoard (2).png)
+](img/6DashBoarda.png)
 
 ---
 
@@ -242,7 +242,7 @@ Based on the findings, the following recommendations can help improve business p
 **Insight & Recommendation:**
 
 ![FNP-SALES-ANALYSIS-DASHBOARD-X-EXCEL-Projects
-](img/)
+](img/7Insight&Recommendation.png)
 
 ---
 
